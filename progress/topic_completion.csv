@@ -1,0 +1,33 @@
+day,date,topic,status
+1,2026-12-06,"Setup, syntax, print, comments",In progress
+2,2026-12-07,"Variables, types, input/output, operators",Not started
+3,2026-12-08,Strings,Not started
+4,2026-12-09,Conditions,Not started
+5,2026-12-10,Loops,Not started
+6,2026-12-11,Lists,Not started
+7,2026-12-12,"Tuples, sets, dicts + Phase 1 test",Not started
+8,2026-12-13,Functions,Not started
+9,2026-12-14,"Lambda, map, filter, args/kwargs",Not started
+10,2026-12-15,"Comprehensions, iterators, generators",Not started
+11,2026-12-16,OOP basics,Not started
+12,2026-12-17,"Inheritance, encapsulation, polymorphism, abstraction",Not started
+13,2026-12-18,"Files, exceptions, modules, testing + Python test",Not started
+14,2026-12-19,Big O,Not started
+15,2026-12-20,"Arrays, linear and binary search",Not started
+16,2026-12-21,"Strings, two pointers",Not started
+17,2026-12-22,Hashing,Not started
+18,2026-12-23,"Sliding window, prefix sums",Not started
+19,2026-12-24,Sorting,Not started
+20,2026-12-25,Linked lists,Not started
+21,2026-12-26,"Stacks, queues, deques",Not started
+22,2026-12-27,Recursion,Not started
+23,2026-12-28,Trees,Not started
+24,2026-12-29,"BST, heaps",Not started
+25,2026-12-30,"Graphs, BFS, DFS",Not started
+26,2026-12-31,Dijkstra,Not started
+27,2027-01-01,"Greedy, intervals",Not started
+28,2027-01-02,Dynamic programming,Not started
+29,2027-01-03,Backtracking,Not started
+30,2027-01-04,Mixed patterns,Not started
+31,2027-01-05,DSA test,Not started
+32,2027-01-06,Final test + 90-day plan,Not started
