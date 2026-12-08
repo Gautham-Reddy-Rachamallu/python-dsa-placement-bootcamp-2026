@@ -3,6 +3,6 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-07,2,Count Odd Numbers in an Interval Range,https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/,Easy,floor division,"Solved With Hints (Submitted, accepted)",3
 2026-12-08,3,Goal Parser Interpretation,https://leetcode.com/problems/goal-parser-interpretation/,Easy,string replace,Solved With Hints (accepted),2
 2026-12-08,3,Palindrome Number,https://leetcode.com/problems/palindrome-number/,Easy,string reverse slice,Solved With Hints (accepted),2
-2026-12-08,3 revision,Calculate Delayed Arrival Time,https://leetcode.com/problems/calculate-delayed-arrival-time/,Easy,modulo,Solved With Hints (accepted),1
-2026-12-08,3 revision,Defanging an IP Address,https://leetcode.com/problems/defanging-an-ip-address/,Easy,string replace,Solved With Hints (accepted),1
+2026-12-08,3 revision,Calculate Delayed Arrival Time,https://leetcode.com/problems/calculate-delayed-arrival-time/,Easy,modulo,"Solved Independently (accepted; topic hint only, own derivation)",1
+2026-12-08,3 revision,Defanging an IP Address,https://leetcode.com/problems/defanging-an-ip-address/,Easy,string replace,"Solved Independently (accepted; topic hint only, own derivation)",1
 2026-12-08,3 revision,Smallest Even Multiple,https://leetcode.com/problems/smallest-even-multiple/,Easy,modulo arithmetic,"Solved Independently (accepted; only constraints given, own paper derivation)",1
