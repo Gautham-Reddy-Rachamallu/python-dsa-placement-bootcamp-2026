@@ -21,4 +21,5 @@ print(d % 10, d // 10)
 
 x = int(input("num1:")); y = int(input("num2:"))
 print(x % y == 0)
-# Ex 6 (pending fix): age = input(...); int(age) + 1
+age = int(input("Age: "))
+print("Next year you will be", age + 1)   # Ex 6 fixed
