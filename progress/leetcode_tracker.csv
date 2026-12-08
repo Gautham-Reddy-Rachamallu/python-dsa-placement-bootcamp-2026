@@ -1,3 +1,5 @@
 date,day,title,url,difficulty,pattern,status,attempts
 2026-12-07,2,Add Two Integers,https://leetcode.com/problems/add-two-integers/,Easy,arithmetic,Solved With Hints (submitted),3
 2026-12-07,2,Count Odd Numbers in an Interval Range,https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/,Easy,floor division,"Solved With Hints (Submitted, accepted)",3
+2026-12-08,3,Goal Parser Interpretation,https://leetcode.com/problems/goal-parser-interpretation/,Easy,string replace,Not Started,0
+2026-12-08,3,Palindrome Number,https://leetcode.com/problems/palindrome-number/,Easy,string reverse slice,Not Started,0

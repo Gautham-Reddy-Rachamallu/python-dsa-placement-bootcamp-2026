@@ -1,7 +1,7 @@
 day,date,topic,status
 1,2026-12-06,"Setup, syntax, print, comments",Done (88)
 2,2026-12-07,"Variables, types, input/output, operators",Done (87)
-3,2026-12-08,Strings,In progress
+3,2026-12-08,Strings,"Done (90, LeetCode pending)"
 4,2026-12-09,Conditions,Not started
 5,2026-12-10,Loops,Not started
 6,2026-12-11,Lists,Not started

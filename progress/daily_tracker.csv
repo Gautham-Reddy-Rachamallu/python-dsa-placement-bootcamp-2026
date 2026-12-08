@@ -1,3 +1,4 @@
 day,date,topic,understanding_score,homework_status,notes
 1,2026-12-06,"Setup, syntax, print, comments",72,Business card done; recap sep/end,Weak: empty-string sep/end
 2,2026-12-07,"Variables, types, input/output, operators",87,Ex1-6 done,"Weak: str*int repeats, TypeError vs concatenation, % vs /"
+3,2026-12-08,"Strings, indexing, slicing, methods, f-strings",90,"Ex1-6 done","Weak: round vs square brackets; follow exact output format"
