@@ -29,3 +29,7 @@
 ## Mistakes
 - Used `word(n)` (call) instead of `word[n]` (index).
 - Forgot the f-string and brackets on first try of Q7.
+
+## LeetCode lessons (Day 3)
+- LeetCode checks the RETURN value; print shows in Stdout but the output is null.
+- Jupyter input() gives str, LeetCode gives the declared type (int for #9): convert with str().
