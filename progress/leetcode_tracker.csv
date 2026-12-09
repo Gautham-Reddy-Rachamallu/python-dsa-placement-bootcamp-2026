@@ -6,3 +6,5 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-08,3 revision,Calculate Delayed Arrival Time,https://leetcode.com/problems/calculate-delayed-arrival-time/,Easy,modulo,"Solved Independently (accepted; topic hint only, own derivation)",1
 2026-12-08,3 revision,Defanging an IP Address,https://leetcode.com/problems/defanging-an-ip-address/,Easy,string replace,"Solved Independently (accepted; topic hint only, own derivation)",1
 2026-12-08,3 revision,Smallest Even Multiple,https://leetcode.com/problems/smallest-even-multiple/,Easy,modulo arithmetic,"Solved Independently (accepted; only constraints given, own paper derivation)",1
+2026-12-09,4,Categorize Box According to Criteria,https://leetcode.com/problems/categorize-box-according-to-criteria/,Easy,conditions,Solved Independently (accepted),1
+2026-12-09,4,Find the Child Who Has the Ball After K Seconds,https://leetcode.com/problems/find-the-child-who-has-the-ball-after-k-seconds/,Easy,modulo + mirror,Attempted (solution shown; revisit 2026-12-12),1

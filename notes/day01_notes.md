@@ -33,3 +33,10 @@
 ## LeetCode lessons (Day 3)
 - LeetCode checks the RETURN value; print shows in Stdout but the output is null.
 - Jupyter input() gives str, LeetCode gives the declared type (int for #9): convert with str().
+
+# Day 4 notes - conditions
+- if/elif/else: chain stops at first True; separate ifs all run. Colon + 4-space indent required.
+- and / or / not; chained compare `0 <= x <= 100`. `x == 1 or 2` is a bug; write `x == 1 or x == 2`.
+- Ties: use <= / >= when equal values are possible (largest of 3 bug with 5,5,3).
+- Compare passwords as text; int(text) can crash with ValueError. Edge cases: age 0.
+- Bounce pattern: r = k % (2*(n-1)); r if r <= n-1 else period - r.
