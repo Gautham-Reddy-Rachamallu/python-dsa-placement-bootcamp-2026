@@ -3,3 +3,4 @@ day,date,topic,understanding_score,homework_status,notes
 2,2026-12-07,"Variables, types, input/output, operators",87,Ex1-6 done,"Weak: str*int repeats, TypeError vs concatenation, % vs /"
 3,2026-12-08,"Strings, indexing, slicing, methods, f-strings",90,Ex1-6 done,Weak: round vs square brackets; follow exact output format
 4,2026-12-09,"Conditions: if/elif/else, and/or/not, nested",82,Ex1-6 done after fixes,Weak: what error x==1 or 2 / missing colon give; if vs elif chains; nested vs and
+5,2026-12-10,"Loops: for/while/range/break/continue/nested",88,Ex1-6 done (prime fixed after debugging),"Weak: loop iterations vs condition checks; loop variable direction; prime flag logic"
