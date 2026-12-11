@@ -17,3 +17,4 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-11,5 extra,Subtract the Product and Sum of Digits of an Integer,https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/,Easy,digit loop,Solved Independently (accepted 123/123),1
 2026-12-11,5 extra,Base 7,https://leetcode.com/problems/base-7/,Easy,repeated division,Solved With Hints (accepted 241/241; %7 and //7 idea given),1
 2026-12-11,5 extra,Sum of Digits in Base K,https://leetcode.com/problems/sum-of-digits-in-base-k/,Easy,base conversion digit loop,Solved Independently (accepted 65/65; used %base and //base taught in #504),1
+2026-12-11,5 extra,Determine if String Halves Are Alike,https://leetcode.com/problems/determine-if-string-halves-are-alike/,Easy,string slicing + counting loop,Solved Independently (accepted),1
