@@ -14,3 +14,5 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-09,4 extra,Add Digits,https://leetcode.com/problems/add-digits/,Easy,math pattern,Not Started (revisit after loops),0
 2026-12-10,5,Number of Steps to Reduce a Number to Zero,https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/,Easy,while loop,Solved Independently (accepted 204/204),1
 2026-12-10,5,Count the Digits That Divide a Number,https://leetcode.com/problems/count-the-digits-that-divide-a-number/,Easy,digit loop,Solved Independently (accepted 56/56),1
+2026-12-11,5 extra,Subtract the Product and Sum of Digits of an Integer,https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/,Easy,digit loop,Solved Independently (accepted 123/123),1
+2026-12-11,5 extra,Base 7,https://leetcode.com/problems/base-7/,Easy,repeated division,Solved With Hints (accepted 241/241; %7 and //7 idea given),1
