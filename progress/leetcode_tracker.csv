@@ -9,9 +9,6 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-09,4,Categorize Box According to Criteria,https://leetcode.com/problems/categorize-box-according-to-criteria/,Easy,conditions,Solved Independently (accepted),1
 2026-12-09,4,Find the Child Who Has the Ball After K Seconds,https://leetcode.com/problems/find-the-child-who-has-the-ball-after-k-seconds/,Easy,modulo + mirror,Attempted (solution shown; revisit 2026-12-12),1
 2026-12-09,4 extra,Detect Capital,https://leetcode.com/problems/detect-capital/,Easy,string methods,Solved Independently (accepted),1
-2026-12-09,4 extra,Maximum 69 Number,https://leetcode.com/problems/maximum-69-number/,Easy,string replace,Attempted (revisit after loops),0
-2026-12-09,4 extra,Check if Binary String Has at Most One Segment of Ones,https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/,Easy,string pattern,Attempted (explained; revisit),0
-2026-12-09,4 extra,Add Digits,https://leetcode.com/problems/add-digits/,Easy,math pattern,Not Started (revisit after loops),0
 2026-12-10,5,Number of Steps to Reduce a Number to Zero,https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/,Easy,while loop,Solved Independently (accepted 204/204),1
 2026-12-10,5,Count the Digits That Divide a Number,https://leetcode.com/problems/count-the-digits-that-divide-a-number/,Easy,digit loop,Solved Independently (accepted 56/56),1
 2026-12-11,5 extra,Subtract the Product and Sum of Digits of an Integer,https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/,Easy,digit loop,Solved Independently (accepted 123/123),1
