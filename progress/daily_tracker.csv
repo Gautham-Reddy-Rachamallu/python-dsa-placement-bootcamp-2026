@@ -4,3 +4,4 @@ day,date,topic,understanding_score,homework_status,notes
 3,2026-12-08,"Strings, indexing, slicing, methods, f-strings",90,Ex1-6 done,Weak: round vs square brackets; follow exact output format
 4,2026-12-09,"Conditions: if/elif/else, and/or/not, nested",82,Ex1-6 done after fixes,Weak: what error x==1 or 2 / missing colon give; if vs elif chains; nested vs and
 5,2026-12-10,"Loops: for/while/range/break/continue/nested",88,Ex1-6 done (prime fixed after debugging),"Weak: loop iterations vs condition checks; loop variable direction; prime flag logic"
+6,2026-12-11,"Lists: indexing, slicing, methods, traversal",86,Ex1-6 done except Ex3 (largest number) pending,"Weak: building max loop from scratch; initialise sums=0; do not mutate list while reading"

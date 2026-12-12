@@ -15,3 +15,5 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-11,5 extra,Base 7,https://leetcode.com/problems/base-7/,Easy,repeated division,Solved With Hints (accepted 241/241; %7 and //7 idea given),1
 2026-12-11,5 extra,Sum of Digits in Base K,https://leetcode.com/problems/sum-of-digits-in-base-k/,Easy,base conversion digit loop,Solved Independently (accepted 65/65; used %base and //base taught in #504),1
 2026-12-11,5 extra,Determine if String Halves Are Alike,https://leetcode.com/problems/determine-if-string-halves-are-alike/,Easy,string slicing + counting loop,Solved Independently (accepted),1
+2026-12-12,6,Running Sum of 1d Array,https://leetcode.com/problems/running-sum-of-1d-array/,Easy,list traversal / build list,Solved Independently (accepted; O(n^2) - optional O(n) rewrite),1
+2026-12-12,6,Find Numbers with Even Number of Digits,https://leetcode.com/problems/find-numbers-with-even-number-of-digits/,Easy,list traversal + digit count,Solved Independently (accepted 106/106),1
