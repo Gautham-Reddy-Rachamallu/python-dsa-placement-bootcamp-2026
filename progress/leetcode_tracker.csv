@@ -19,3 +19,7 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-12,6,Find Numbers with Even Number of Digits,https://leetcode.com/problems/find-numbers-with-even-number-of-digits/,Easy,list traversal + digit count,Solved Independently (accepted 106/106),1
 2026-12-12,7,Check if the Sentence Is Pangram,https://leetcode.com/problems/check-if-the-sentence-is-pangram/,Easy,sets,Solved Independently (accepted 88/88),1
 2026-12-13,7,Jewels and Stones,https://leetcode.com/problems/jewels-and-stones/,Easy,membership / counting,Solved Independently (accepted 255/255; problem statement clarified),1
+2026-12-13,7 extra,Add Digits,https://leetcode.com/problems/add-digits/,Easy,digit loop,Solved Independently (accepted 1101/1101),1
+2026-12-13,7 extra,Maximum 69 Number,https://leetcode.com/problems/maximum-69-number/,Easy,string replace,Solved With Hints (accepted 153/153; str vs int bug hinted),2
+2026-12-13,7 extra,Count Operations to Obtain Zero,https://leetcode.com/problems/count-operations-to-obtain-zero/,Easy,while loop,Solved Independently (accepted 161/161),1
+2026-12-13,7 extra,Average Salary Excluding the Minimum and Maximum Salary,https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/,Easy,list traversal,Solved Independently (accepted 43/43),1
