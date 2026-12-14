@@ -23,3 +23,8 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-13,7 extra,Maximum 69 Number,https://leetcode.com/problems/maximum-69-number/,Easy,string replace,Solved With Hints (accepted 153/153; str vs int bug hinted),2
 2026-12-13,7 extra,Count Operations to Obtain Zero,https://leetcode.com/problems/count-operations-to-obtain-zero/,Easy,while loop,Solved Independently (accepted 161/161),1
 2026-12-13,7 extra,Average Salary Excluding the Minimum and Maximum Salary,https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/,Easy,list traversal,Solved Independently (accepted 43/43),1
+2026-12-14,7 extra,Max Consecutive Ones,https://leetcode.com/problems/max-consecutive-ones/,Easy,list counter,Solved Independently (accepted 45/45),1
+2026-12-14,7 extra,Kids With the Greatest Number of Candies,https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/,Easy,list + max,Solved Independently (accepted 103/103; O(n^2) - max inside loop),1
+2026-12-14,7 extra,Contains Duplicate,https://leetcode.com/problems/contains-duplicate/,Easy,sets,Solved With Hints (accepted 80/80; len(set) idea hinted),1
+2026-12-14,7 extra,Final Value of Variable After Performing Operations,https://leetcode.com/problems/final-value-of-variable-after-performing-operations/,Easy,list of strings loop,Solved Independently (accepted 259/259),1
+2026-12-14,7 extra,Number of Good Pairs,https://leetcode.com/problems/number-of-good-pairs/,Easy,nested loops over list,Solved Independently (accepted 49/49),1
