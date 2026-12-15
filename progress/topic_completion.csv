@@ -6,7 +6,7 @@ day,date,topic,status
 5,2026-12-10,Loops,"Done (88)"
 6,2026-12-11,Lists,"Done (86 provisional, Ex3 pending)"
 7,2026-12-12,"Tuples, sets, dicts + Phase 1 test","Done (82 provisional; Ex3 + Q11 max pending)"
-8,2026-12-13,Functions,Not started
+8,2026-12-13,Functions,"In progress (78 provisional; Ex1/4/5 fixes pending)"
 9,2026-12-14,"Lambda, map, filter, args/kwargs",Not started
 10,2026-12-15,"Comprehensions, iterators, generators",Not started
 11,2026-12-16,OOP basics,Not started
