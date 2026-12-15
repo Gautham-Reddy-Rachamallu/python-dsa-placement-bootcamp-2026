@@ -28,3 +28,5 @@ date,day,title,url,difficulty,pattern,status,attempts
 2026-12-14,7 extra,Contains Duplicate,https://leetcode.com/problems/contains-duplicate/,Easy,sets,Solved With Hints (accepted 80/80; len(set) idea hinted),1
 2026-12-14,7 extra,Final Value of Variable After Performing Operations,https://leetcode.com/problems/final-value-of-variable-after-performing-operations/,Easy,list of strings loop,Solved Independently (accepted 259/259),1
 2026-12-14,7 extra,Number of Good Pairs,https://leetcode.com/problems/number-of-good-pairs/,Easy,nested loops over list,Solved Independently (accepted 49/49),1
+2026-12-15,8,Build Array from Permutation,https://leetcode.com/problems/build-array-from-permutation/,Easy,list indexing / build list,Solved Independently (accepted 140/140),1
+2026-12-15,8,Maximum Number of Words Found in Sentences,https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/,Easy,strings split + best so far,Solved Independently (accepted 90/90),1
