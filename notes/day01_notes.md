@@ -62,3 +62,11 @@
 - set {..}: unique, unordered, no indexing; add/remove/discard; | union, & intersection, - difference; empty set is set(); x in set ~ O(1).
 - dict {k: v}: key lookup d[k] (KeyError if missing), d.get(k, default), k in d checks keys; items(); counting pattern d[x] = d.get(x, 0) + 1.
 - Strings are immutable: s.lower() returns a new string, store it back.
+
+---
+## Days 8-9 quick notes
+- Function: def name(params): ... return value. No return gives None. Return several values = a tuple, order matters.
+- lambda x: expression (one expression, returns automatically). sorted(list, key=lambda w: len(w)) sorts by the key score.
+- map(f, list) changes every item; filter(f, list) keeps items where f is True; wrap in list(...).
+- *args = tuple of extra positional values; **kwargs = dict of labelled values. Order: normal, *args, **kwargs.
+- One-item tuple prints with a comma: (6,).

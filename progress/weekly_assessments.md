@@ -1,1 +1,10 @@
 # Weekly assessments
+
+## Week 1 (Days 1-7, Dec 6-12): Python fundamentals
+Scores: D1 88, D2 87, D3 90, D4 82, D5 88, D6 86, D7 82. Phase 1 assessment about 80% (9.5/12).
+Weak: tracing list methods, dict key types, best-so-far pattern (largest-number exercise skipped).
+
+## Week 2 (Days 8-13, Dec 13 onward): Python programming (in progress)
+- Day 8 functions: 78 provisional. Open fixes: is_prime, reverse_string, stats.
+- Day 9 lambda/map/filter/args/kwargs: 86 provisional. Assessment 6/6. Open fix: biggest(*args).
+- LeetCode: 33 problems in tracker (see leetcode_tracker.csv with complexity columns).
