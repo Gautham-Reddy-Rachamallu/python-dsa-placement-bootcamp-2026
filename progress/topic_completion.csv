@@ -7,7 +7,7 @@ day,date,topic,status
 6,2026-12-11,Lists,"Done (86 provisional, Ex3 pending)"
 7,2026-12-12,"Tuples, sets, dicts + Phase 1 test","Done (82 provisional; Ex3 + Q11 max pending)"
 8,2026-12-13,Functions,"In progress (78 provisional; Ex1/4/5 fixes pending)"
-9,2026-12-14,"Lambda, map, filter, args/kwargs",Not started
+9,2026-12-14,"Lambda, map, filter, args/kwargs",Completed (provisional; biggest fix pending)
 10,2026-12-15,"Comprehensions, iterators, generators",Not started
 11,2026-12-16,OOP basics,Not started
 12,2026-12-17,"Inheritance, encapsulation, polymorphism, abstraction",Not started

@@ -7,3 +7,4 @@ day,date,topic,understanding_score,homework_status,notes
 6,2026-12-11,"Lists: indexing, slicing, methods, traversal",86,Ex1-6 done except Ex3 (largest number) pending,"Weak: building max loop from scratch; initialise sums=0; do not mutate list while reading"
 7,2026-12-12,"Tuples, sets, dictionaries + Phase 1 assessment",82,Ex1-6 done (Ex4 format fix pending); Phase 1 assessment ~80%,"Weak: tracing list methods; dict key types; max-loop from scratch (Ex3/Q11 pending)"
 8,2026-12-14,"Functions: def, parameters, return, defaults, scope",78,Ex3+Ex6 done; Ex1/4/5 fixes pending; largest skipped,"Weak: prime flag/decide after loop; string immutability; tuple return order; best-so-far pattern"
+9,2026-12-16,"Lambda, map, filter, *args, **kwargs",86,Ex1-6 done; assessment 6/6; biggest fix pending; LeetCode 1672/905 assigned,"Weak: comparison direction in best-so-far; one-item tuple comma; Day 8 fixes open"
