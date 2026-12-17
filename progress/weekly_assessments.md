@@ -8,3 +8,4 @@ Weak: tracing list methods, dict key types, best-so-far pattern (largest-number 
 - Day 8 functions: 78 provisional. Open fixes: is_prime, reverse_string, stats.
 - Day 9 lambda/map/filter/args/kwargs: 86 provisional. Assessment 6/6. Open fix: biggest(*args).
 - LeetCode: 33 problems in tracker (see leetcode_tracker.csv with complexity columns).
+- Day 10 comprehensions/iterators/generators: 90 provisional. Assessment 6/6 after two fixes. LeetCode 977 independent, 1160 with hints.

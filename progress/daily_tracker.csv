@@ -8,3 +8,4 @@ day,date,topic,understanding_score,homework_status,notes
 7,2026-12-12,"Tuples, sets, dictionaries + Phase 1 assessment",82,Ex1-6 done (Ex4 format fix pending); Phase 1 assessment ~80%,"Weak: tracing list methods; dict key types; max-loop from scratch (Ex3/Q11 pending)"
 8,2026-12-14,"Functions: def, parameters, return, defaults, scope",78,Ex3+Ex6 done; Ex1/4/5 fixes pending; largest skipped,"Weak: prime flag/decide after loop; string immutability; tuple return order; best-so-far pattern"
 9,2026-12-16,"Lambda, map, filter, *args, **kwargs",86,Ex1-6 done; assessment 6/6; biggest fix pending; LeetCode 1672/905 assigned,"Weak: comparison direction in best-so-far; one-item tuple comma; Day 8 fixes open"
+10,2026-12-17,"Comprehensions, iterators, generators",90,Ex1-5 done; assessment 6/6 after fixes; LeetCode 977 independent 1160 with hints,"Weak: append inside comprehension; generator vs tuple; list copy / is vs in; biggest + Day 8 fixes open"
