@@ -9,7 +9,7 @@ day,date,topic,status
 8,2026-12-13,Functions,"In progress (78 provisional; Ex1/4/5 fixes pending)"
 9,2026-12-14,"Lambda, map, filter, args/kwargs",Completed (provisional; biggest fix pending)
 10,2026-12-15,"Comprehensions, iterators, generators",Completed (provisional)
-11,2026-12-16,OOP basics,Not started
+11,2026-12-16,OOP basics,Completed (provisional)
 12,2026-12-17,"Inheritance, encapsulation, polymorphism, abstraction",Not started
 13,2026-12-18,"Files, exceptions, modules, testing + Python test",Not started
 14,2026-12-19,Big O,Not started

@@ -9,3 +9,4 @@ Weak: tracing list methods, dict key types, best-so-far pattern (largest-number 
 - Day 9 lambda/map/filter/args/kwargs: 86 provisional. Assessment 6/6. Open fix: biggest(*args).
 - LeetCode: 33 problems in tracker (see leetcode_tracker.csv with complexity columns).
 - Day 10 comprehensions/iterators/generators: 90 provisional. Assessment 6/6 after two fixes. LeetCode 977 independent, 1160 with hints.
+- Day 11 OOP (classes, objects, __init__, self, methods): 88 provisional. Assessment 6/6 after fixes. LeetCode 1603, 1475 independent.
