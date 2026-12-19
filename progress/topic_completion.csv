@@ -10,7 +10,7 @@ day,date,topic,status
 9,2026-12-14,"Lambda, map, filter, args/kwargs",Completed (provisional; biggest fix pending)
 10,2026-12-15,"Comprehensions, iterators, generators",Completed (provisional)
 11,2026-12-16,OOP basics,Completed (provisional)
-12,2026-12-17,"Inheritance, encapsulation, polymorphism, abstraction",Not started
+12,2026-12-17,"Inheritance, encapsulation, polymorphism, abstraction",Completed (provisional)
 13,2026-12-18,"Files, exceptions, modules, testing + Python test",Not started
 14,2026-12-19,Big O,Not started
 15,2026-12-20,"Arrays, linear and binary search",Not started
